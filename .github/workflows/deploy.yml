@@ -167,7 +167,7 @@ jobs:
 
       - name: 🔓 Release WireGuard connection lock
         if: always()
-        uses: guibranco/github-artifact-lock-action/release-lock@8953cfe11fc50308b8dedc746ca520a6116f3de8 # v3.0.25
+        uses: guibranco/github-artifact-lock-action/release-lock@6716aed73b6f9637a4da1a502a791f6b2e4afe22 # v3.0.26
         with:
           lock-name: wireguard-connection
 
